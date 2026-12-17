@@ -10,13 +10,16 @@ import java.util.Scanner;
 public class MiAmore {
 
     public static void main(String[] args) {
+        
+Scanner clavier = new Scanner(System.in);
+int rejouer;
 
+do {
+   
         System.out.println("Bienvenue Mi Amore !");
         System.out.println("Ici, pas de Bernoulli ni de Poiseuille.");
         System.out.println("Juste un nombre entre 1 et 100 à deviner.");
         System.out.println("Normalement, c'est plus facile que le partiel de physique.");
-
-        Scanner clavier = new Scanner(System.in);
 
 System.out.println("Choisis ton niveau de souffrance Mi Amore :");
 System.out.println("1 - Bernoulli sans pertes de charge");
@@ -95,4 +98,16 @@ if (tentatives <= 3) {
     System.out.println("Même Poiseuille aurait trouvé plus vite.");
     System.out.println("Direction les rattrapages Mi Amore !");
 }
+System.out.println("Alors Mi Amore, on remet la pression ?");
+    System.out.println("1 - Rejouer, Bernoulli croit en moi !");
+    System.out.println("2 - Quitter, j'ai assez souffert.");
+
+    rejouer = clavier.nextInt();
+
+} while (rejouer == 1);
+
+System.out.println("Arrivederci Mi Amore !");
+System.out.println("Que la résultante des forces soit avec toi.");
+
+Clavier.close();
 }}
