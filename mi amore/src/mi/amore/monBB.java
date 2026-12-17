@@ -17,14 +17,36 @@ public class MiAmore {
         System.out.println("Normalement, c'est plus facile que le partiel de physique.");
 
         Random hasard = new Random();
-int nombreSecret = hasard.nextInt(100) + 1;
+        int nombreSecret = hasard.nextInt(100) + 1;
 
-Scanner clavier = new Scanner(System.in);
+        Scanner clavier = new Scanner(System.in);
 
-System.out.println("Alors Mi Amore, fais chauffer tes neurones !");
-System.out.println("Bernoulli compte sur toi, propose un nombre :");
+        System.out.println("Alors Mi Amore, fais chauffer tes neurones !");
+        System.out.println("Bernoulli compte sur toi, propose un nombre :");
 
-int proposition = clavier.nextInt();
-    }
+        int proposition = clavier.nextInt();
     
+
+    while (proposition != nombreSecret) {
+
+    if (proposition < nombreSecret) {
+        System.out.println("Trop petit Mi Amore !");
+        System.out.println("Même le débit de Poiseuille est plus élevé.");
+    } else {
+        System.out.println("Trop grand Mi Amore !");
+        System.out.println("Doucement, tu vas exploser la pression !");
+    }
+
+    System.out.println("Bernoulli te laisse une autre chance :");
+    proposition = clavier.nextInt();
 }
+
+    System.out.println (
+            
+
+    "Bravo Mi Amore, tu as trouvé !");
+    System.out.println (
+            
+
+    "Même Newton serait fier de toi.");
+}}
