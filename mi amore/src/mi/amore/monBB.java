@@ -16,10 +16,43 @@ public class MiAmore {
         System.out.println("Juste un nombre entre 1 et 100 à deviner.");
         System.out.println("Normalement, c'est plus facile que le partiel de physique.");
 
-        Random hasard = new Random();
-        int nombreSecret = hasard.nextInt(100) + 1;
-
         Scanner clavier = new Scanner(System.in);
+
+System.out.println("Choisis ton niveau de souffrance Mi Amore :");
+System.out.println("1 - Bernoulli sans pertes de charge");
+System.out.println("2 - Poiseuille sous pression");
+System.out.println("3 - Partiel de physique sans calculatrice");
+System.out.println("4 - Diagonalisation de l'enfer");
+
+int niveau = clavier.nextInt();
+int maximum;
+
+switch (niveau) {
+    case 1:
+        maximum = 10;
+        break;
+
+    case 2:
+        maximum = 100;
+        break;
+
+    case 3:
+        maximum = 1000;
+        break;
+
+    case 4:
+        maximum = 10000;
+        break;
+
+    default:
+        maximum = 100;
+        System.out.println("Même choisir un niveau est compliqué Mi Amore !");
+}
+
+Random hasard = new Random();
+int nombreSecret = hasard.nextInt(maximum) + 1;
+
+System.out.println("Devine un nombre entre 1 et " + maximum);
 
         System.out.println("Alors Mi Amore, fais chauffer tes neurones !");
         System.out.println("Bernoulli compte sur toi, propose un nombre :");
