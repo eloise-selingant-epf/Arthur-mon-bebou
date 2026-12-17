@@ -7,7 +7,7 @@ package mi.amore;
 import java.util.Random;
 import java.util.Scanner;
 
-public class MiAmore {
+public class monBB{
 
     public static void main(String[] args) {
         
