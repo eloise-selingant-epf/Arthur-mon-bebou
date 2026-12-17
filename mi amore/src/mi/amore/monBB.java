@@ -109,5 +109,5 @@ System.out.println("Alors Mi Amore, on remet la pression ?");
 System.out.println("Arrivederci Mi Amore !");
 System.out.println("Que la résultante des forces soit avec toi.");
 
-Clavier.close();
+clavier.close();
 }}
