@@ -4,6 +4,9 @@
  */
 package mi.amore;
 
+import java.util.Random;
+import java.util.Scanner;
+
 public class MiAmore {
 
     public static void main(String[] args) {
@@ -13,5 +16,15 @@ public class MiAmore {
         System.out.println("Juste un nombre entre 1 et 100 à deviner.");
         System.out.println("Normalement, c'est plus facile que le partiel de physique.");
 
+        Random hasard = new Random();
+int nombreSecret = hasard.nextInt(100) + 1;
+
+Scanner clavier = new Scanner(System.in);
+
+System.out.println("Alors Mi Amore, fais chauffer tes neurones !");
+System.out.println("Bernoulli compte sur toi, propose un nombre :");
+
+int proposition = clavier.nextInt();
     }
+    
 }
